@@ -19,5 +19,3 @@
 | `GET /api/stops/search?q=` | megállók és járatok keresése (min. 2 karakter) |
 | `GET /api/stops/:id` | egy megálló adatai |
 | `GET /api/stops/:id/departures?limit=` | következő menetrend szerinti indulások |
-
-A `data/` mappa és a `node_modules` ne kerüljön be a Moodle-ös feltöltésbe.
