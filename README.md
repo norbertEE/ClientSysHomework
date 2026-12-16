@@ -1,5 +1,21 @@
 # Budapest Go Mini
 
+## Függőségek telepítése
+
+A projekt gyökerében (frontend):
+
+```
+npm install
+npm install @mui/material @emotion/react @emotion/styled @mui/icons-material react-router-dom leaflet react-leaflet
+npm install -D @types/leaflet
+```
+
+A `server/` mappában (backend):
+
+```
+npm install
+```
+
 ## Backend indítása
 
 1. Töltsd le a GTFS-t: https://bkk.hu/gtfs/budapest_gtfs.zip
@@ -10,6 +26,14 @@
    npm run import     # létrehozza a data/gtfs.sqlite fájlt (a stop_times miatt eltarthat egy ideig)
    npm start          # API: http://localhost:3000
    ```
+
+## Frontend indítása
+
+A projekt gyökerében (közben a backendnek is futnia kell):
+
+```
+npm run dev          # http://localhost:63576
+```
 
 ## API
 
